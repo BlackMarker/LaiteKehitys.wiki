@@ -1,4 +1,3 @@
 #Profiili As
-###Asiakastarina
-
+###MindMap
 ![](https://i.imgur.com/eEjY46V.png)
