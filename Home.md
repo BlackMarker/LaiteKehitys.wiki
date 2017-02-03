@@ -13,4 +13,7 @@ Pertti Perus on opislkelija... tarinaa tahan.
 ![](https://i.imgur.com/eEjY46V.png)
 ##Sidosryhmät (Stakeholders) ja profiilikuvaukset
 <table>
+<tr> 
+<th> Jez Jez</th>
+</tr>
 </table>
